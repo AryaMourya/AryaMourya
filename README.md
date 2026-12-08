@@ -27,8 +27,4 @@ Also consistent with DSA and open to open-source programs for contribution.
 ![](https://github-readme-stats.shion.dev/api?username=AryaMourya&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=AryaMourya&theme=tokyonight&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=AryaMourya&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
-
----
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 ```
